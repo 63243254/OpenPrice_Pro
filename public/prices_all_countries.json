@@ -2,23 +2,23 @@
   "meta": {
     "schemaVersion": 4,
     "strictRealOnly": true,
-    "updatedAt": "2026-12-16T07:34:27.601Z",
-    "updatedAtBeijing": "2026-12-16 15:34:27",
-    "nextScheduledUpdateBeijing": "2026-12-17 00:00:00",
+    "updatedAt": "2026-12-16T22:50:11.915Z",
+    "updatedAtBeijing": "2026-12-17 06:50:11",
+    "nextScheduledUpdateBeijing": "2026-12-18 00:00:00",
     "scheduleRule": "每天 00:00 自动更新 (Asia/Shanghai)",
     "fxStatus": "live",
     "fxSource": "open.er-api.com",
     "fxLastUpdateUtc": "Wed, 16 Dec 2026 00:02:31 +0000",
     "fxCurrencyCount": 166,
     "usdToCny": 6.707307,
-    "liveIapProbedCount": 949,
-    "liveStorefrontsHit": 55,
+    "liveIapProbedCount": 975,
+    "liveStorefrontsHit": 53,
     "appleTargetStorefronts": 173,
     "gplayRangeHits": 204,
     "gplayExactSkuHits": 0,
     "webStripeLiveProbedCount": 0,
     "webVerifiedReceiptsCount": 40,
-    "durationMs": 52334
+    "durationMs": 52666
   },
   "rates": {
     "USD": 1,
@@ -448,131 +448,155 @@
           false,
           "£6.99"
         ],
+        "DE": [
+          "EUR",
+          7.99,
+          false,
+          "7,99 €"
+        ],
         "ES": [
           "EUR",
           7.99,
           false,
           "7,99 €"
         ],
-        "FI": [
-          "EUR",
+        "PA": [
+          "USD",
           7.99,
           false,
-          "7,99 €"
+          "USD 7.99"
         ],
-        "FM": [
-          "USD",
-          5,
-          false,
-          "USD 5.00"
-        ],
-        "GA": [
-          "USD",
-          5.99,
-          false,
-          "USD 5.99"
-        ],
-        "GE": [
-          "USD",
-          6.99,
-          false,
-          "USD 6.99"
-        ],
-        "GR": [
-          "EUR",
-          7.99,
-          false,
-          "7,99 €"
-        ],
-        "GT": [
-          "USD",
-          5.99,
-          false,
-          "USD 5.99"
-        ],
-        "GW": [
+        "PG": [
           "USD",
           4.99,
           false,
           "USD 4.99"
         ],
-        "GY": [
-          "USD",
-          5.99,
-          false,
-          "USD 5.99"
-        ],
-        "HN": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "HR": [
+        "PT": [
           "EUR",
           7.99,
           false,
           "7,99 €"
         ],
-        "IE": [
-          "EUR",
-          7.99,
-          false,
-          "€7.99"
-        ],
-        "IQ": [
-          "USD",
-          4.99,
-          false,
-          "$4.99"
-        ],
-        "IS": [
-          "USD",
-          9.99,
-          false,
-          "USD 9.99"
-        ],
-        "JM": [
-          "USD",
-          5.99,
-          false,
-          "USD 5.99"
-        ],
-        "JO": [
-          "USD",
-          4.99,
-          false,
-          "$4.99"
-        ],
-        "KG": [
-          "USD",
-          5.99,
-          false,
-          "USD 5.99"
-        ],
-        "KH": [
-          "USD",
-          5.49,
-          false,
-          "USD 5.49"
-        ],
-        "KN": [
+        "PW": [
           "USD",
           8,
           false,
           "USD 8.00"
         ],
-        "KW": [
+        "PY": [
           "USD",
-          7.99,
+          5.99,
           false,
-          "$7.99"
+          "USD 5.99"
         ],
-        "KY": [
+        "QA": [
+          "QAR",
+          29.99,
+          false,
+          "QAR 29.99"
+        ],
+        "RS": [
+          "EUR",
+          5.99,
+          false,
+          "5,99 €"
+        ],
+        "RW": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "SB": [
+          "USD",
+          5,
+          false,
+          "USD 5.00"
+        ],
+        "SC": [
           "USD",
           7.99,
           false,
           "USD 7.99"
+        ],
+        "SI": [
+          "EUR",
+          7.99,
+          false,
+          "7,99 €"
+        ],
+        "SK": [
+          "EUR",
+          7.99,
+          false,
+          "7,99 €"
+        ],
+        "SL": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "SN": [
+          "USD",
+          5.99,
+          false,
+          "USD 5.99"
+        ],
+        "SR": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "SV": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "SZ": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "TC": [
+          "USD",
+          8,
+          false,
+          "USD 8.00"
+        ],
+        "TD": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "TJ": [
+          "USD",
+          5.99,
+          false,
+          "USD 5.99"
+        ],
+        "TM": [
+          "USD",
+          7.99,
+          false,
+          "USD 7.99"
+        ],
+        "TN": [
+          "USD",
+          4.99,
+          false,
+          "$4.99"
+        ],
+        "TO": [
+          "USD",
+          7,
+          false,
+          "USD 7.00"
         ]
       },
       "gpt-plus-m": {
@@ -714,127 +738,151 @@
           false,
           "£19.99"
         ],
+        "DE": [
+          "EUR",
+          22.99,
+          false,
+          "22,99 €"
+        ],
         "ES": [
           "EUR",
           22.99,
           false,
           "22,99 €"
         ],
-        "FI": [
+        "PA": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "PG": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "PT": [
           "EUR",
           22.99,
           false,
           "22,99 €"
         ],
-        "FM": [
+        "PW": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "GA": [
+        "PY": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "GE": [
+        "QA": [
+          "QAR",
+          69.99,
+          false,
+          "QAR 69.99"
+        ],
+        "RS": [
+          "EUR",
+          22.99,
+          false,
+          "22,99 €"
+        ],
+        "RW": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "SB": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "SC": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "SI": [
+          "EUR",
+          22.99,
+          false,
+          "22,99 €"
+        ],
+        "SK": [
+          "EUR",
+          22.99,
+          false,
+          "22,99 €"
+        ],
+        "SL": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "SN": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "SR": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "SV": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "SZ": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "TC": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "TD": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "TJ": [
           "USD",
           22.99,
           false,
           "USD 22.99"
         ],
-        "GR": [
-          "EUR",
-          22.99,
-          false,
-          "22,99 €"
-        ],
-        "GT": [
+        "TM": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "GW": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "GY": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "HN": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "HR": [
-          "EUR",
-          22.99,
-          false,
-          "22,99 €"
-        ],
-        "IE": [
-          "EUR",
-          22.99,
-          false,
-          "€22.99"
-        ],
-        "IQ": [
+        "TN": [
           "USD",
           19.99,
           false,
           "$19.99"
         ],
-        "IS": [
-          "USD",
-          22.99,
-          false,
-          "USD 22.99"
-        ],
-        "JM": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "JO": [
-          "USD",
-          19.99,
-          false,
-          "$19.99"
-        ],
-        "KG": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "KH": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "KN": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "KW": [
-          "USD",
-          19.99,
-          false,
-          "$19.99"
-        ],
-        "KY": [
+        "TO": [
           "USD",
           19.99,
           false,
@@ -980,121 +1028,157 @@
           false,
           "£88.90"
         ],
+        "DE": [
+          "EUR",
+          102.99,
+          false,
+          "102,99 €"
+        ],
         "ES": [
           "EUR",
           102.99,
           false,
           "102,99 €"
         ],
-        "FI": [
-          "EUR",
-          102.99,
-          false,
-          "102,99 €"
-        ],
-        "GA": [
+        "PA": [
           "USD",
           100,
           false,
           "USD 100.00"
         ],
-        "GE": [
+        "PG": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "PT": [
+          "EUR",
+          102.99,
+          false,
+          "102,99 €"
+        ],
+        "PW": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "PY": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "QA": [
+          "QAR",
+          364.99,
+          false,
+          "QAR 364.99"
+        ],
+        "RS": [
+          "EUR",
+          102.99,
+          false,
+          "102,99 €"
+        ],
+        "RW": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SB": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SC": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SI": [
+          "EUR",
+          102.99,
+          false,
+          "102,99 €"
+        ],
+        "SK": [
+          "EUR",
+          102.99,
+          false,
+          "102,99 €"
+        ],
+        "SL": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SN": [
           "USD",
           117.99,
           false,
           "USD 117.99"
         ],
-        "GR": [
-          "EUR",
-          102.99,
-          false,
-          "102,99 €"
-        ],
-        "GT": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "GW": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "GY": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "HN": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "HR": [
-          "EUR",
-          102.99,
-          false,
-          "102,99 €"
-        ],
-        "IE": [
-          "EUR",
-          102.99,
-          false,
-          "€102.99"
-        ],
-        "IQ": [
-          "USD",
-          100,
-          false,
-          "$100.00"
-        ],
-        "IS": [
-          "USD",
-          123.99,
-          false,
-          "USD 123.99"
-        ],
-        "JM": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "JO": [
-          "USD",
-          100,
-          false,
-          "$100.00"
-        ],
-        "KG": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "KH": [
+        "SR": [
           "USD",
           109.99,
           false,
           "USD 109.99"
         ],
-        "KN": [
+        "ST": [
           "USD",
           100,
           false,
           "USD 100.00"
         ],
-        "KW": [
+        "SV": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SZ": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TC": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TD": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TJ": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TM": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TN": [
           "USD",
           100,
           false,
           "$100.00"
         ],
-        "KY": [
+        "TO": [
           "USD",
           100,
           false,
@@ -1240,125 +1324,143 @@
           false,
           "£200.00"
         ],
+        "DE": [
+          "EUR",
+          229,
+          false,
+          "229,00 €"
+        ],
         "ES": [
           "EUR",
           229,
           false,
           "229,00 €"
         ],
-        "FI": [
+        "PA": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "PG": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "PT": [
           "EUR",
           229,
           false,
           "229,00 €"
         ],
-        "GA": [
+        "PW": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "GE": [
+        "PY": [
           "USD",
-          250,
+          200,
           false,
-          "USD 250.00"
+          "USD 200.00"
         ],
-        "GR": [
+        "QA": [
+          "QAR",
+          699.99,
+          false,
+          "QAR 699.99"
+        ],
+        "RS": [
           "EUR",
           229,
           false,
           "229,00 €"
         ],
-        "GT": [
+        "RW": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "GW": [
+        "SC": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "GY": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "HN": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "HR": [
+        "SI": [
           "EUR",
           229,
           false,
           "229,00 €"
         ],
-        "IE": [
+        "SK": [
           "EUR",
           229,
           false,
-          "€229.00"
+          "229,00 €"
         ],
-        "IQ": [
+        "SL": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "SN": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "SR": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "SV": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "SZ": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "TC": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "TD": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "TJ": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "TM": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "TN": [
           "USD",
           200,
           false,
           "$200.00"
-        ],
-        "IS": [
-          "USD",
-          250,
-          false,
-          "USD 250.00"
-        ],
-        "JM": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "JO": [
-          "USD",
-          200,
-          false,
-          "$200.00"
-        ],
-        "KG": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "KH": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "KN": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "KW": [
-          "USD",
-          200,
-          false,
-          "$200.00"
-        ],
-        "KY": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
         ]
       },
       "gpt-pro-500": {
@@ -1506,113 +1608,143 @@
           false,
           "509,99 €"
         ],
-        "FM": [
+        "PA": [
           "USD",
           500,
           false,
           "USD 500.00"
         ],
-        "GA": [
+        "PG": [
           "USD",
           500,
           false,
           "USD 500.00"
         ],
-        "GE": [
-          "USD",
-          589.99,
-          false,
-          "USD 589.99"
-        ],
-        "GR": [
+        "PT": [
           "EUR",
           509.99,
           false,
           "509,99 €"
         ],
-        "GT": [
+        "PW": [
           "USD",
           500,
           false,
           "USD 500.00"
         ],
-        "GW": [
+        "PY": [
           "USD",
           500,
           false,
           "USD 500.00"
         ],
-        "GY": [
-          "USD",
-          500,
+        "QA": [
+          "QAR",
+          1819.99,
           false,
-          "USD 500.00"
+          "QAR 1,819.99"
         ],
-        "HN": [
-          "USD",
-          500,
-          false,
-          "USD 500.00"
-        ],
-        "HR": [
+        "RS": [
           "EUR",
           509.99,
           false,
           "509,99 €"
         ],
-        "IE": [
+        "RW": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
+        ],
+        "SB": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
+        ],
+        "SC": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
+        ],
+        "SI": [
           "EUR",
           509.99,
           false,
-          "€509.99"
+          "509,99 €"
         ],
-        "IQ": [
-          "USD",
-          500,
+        "SK": [
+          "EUR",
+          509.99,
           false,
-          "$500.00"
+          "509,99 €"
         ],
-        "IS": [
-          "USD",
-          619.99,
-          false,
-          "USD 619.99"
-        ],
-        "JM": [
+        "SL": [
           "USD",
           500,
           false,
           "USD 500.00"
         ],
-        "JO": [
-          "USD",
-          500,
-          false,
-          "$500.00"
-        ],
-        "KG": [
-          "USD",
-          500,
-          false,
-          "USD 500.00"
-        ],
-        "KH": [
+        "SR": [
           "USD",
           549.99,
           false,
           "USD 549.99"
         ],
-        "KN": [
+        "ST": [
           "USD",
           500,
           false,
           "USD 500.00"
         ],
-        "KW": [
+        "SV": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
+        ],
+        "SZ": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
+        ],
+        "TC": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
+        ],
+        "TD": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
+        ],
+        "TJ": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
+        ],
+        "TM": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
+        ],
+        "TN": [
           "USD",
           500,
           false,
           "$500.00"
+        ],
+        "TO": [
+          "USD",
+          500,
+          false,
+          "USD 500.00"
         ]
       }
     },
@@ -1756,131 +1888,155 @@
           false,
           "£20.00"
         ],
-        "FI": [
+        "DE": [
           "EUR",
           22,
           false,
           "22,00 €"
         ],
-        "FJ": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "FM": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "GA": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "GR": [
+        "FR": [
           "EUR",
           22,
           false,
           "22,00 €"
         ],
-        "GT": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "GW": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "GY": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "HN": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "HR": [
-          "EUR",
-          22,
-          false,
-          "22,00 €"
-        ],
-        "IE": [
-          "EUR",
-          22,
-          false,
-          "€22.00"
-        ],
-        "IQ": [
+        "OM": [
           "USD",
           20,
           false,
           "$20.00"
         ],
-        "IS": [
+        "PG": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "PT": [
+          "EUR",
+          22,
+          false,
+          "22,00 €"
+        ],
+        "PW": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "PY": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "QA": [
+          "QAR",
+          69.99,
+          false,
+          "QAR 69.99"
+        ],
+        "RS": [
+          "EUR",
+          22,
+          false,
+          "22,00 €"
+        ],
+        "RW": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "SB": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "SC": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "SI": [
+          "EUR",
+          22,
+          false,
+          "22,00 €"
+        ],
+        "SK": [
+          "EUR",
+          22,
+          false,
+          "22,00 €"
+        ],
+        "SL": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "SN": [
           "USD",
           25,
           false,
           "USD 25.00"
         ],
-        "JM": [
+        "SR": [
+          "USD",
+          22,
+          false,
+          "USD 22.00"
+        ],
+        "SV": [
           "USD",
           20,
           false,
           "USD 20.00"
         ],
-        "JO": [
+        "SZ": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "TC": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "TD": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "TJ": [
+          "USD",
+          22,
+          false,
+          "USD 22.00"
+        ],
+        "TM": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "TN": [
           "USD",
           20,
           false,
           "$20.00"
         ],
-        "KG": [
-          "USD",
-          22,
-          false,
-          "USD 22.00"
-        ],
-        "KH": [
-          "USD",
-          22,
-          false,
-          "USD 22.00"
-        ],
-        "KN": [
+        "TO": [
           "USD",
           20,
           false,
           "USD 20.00"
-        ],
-        "KW": [
-          "USD",
-          20,
-          false,
-          "$20.00"
-        ],
-        "KY": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "LA": [
-          "USD",
-          22,
-          false,
-          "USD 22.00"
         ]
       },
       "claude-pro-y": {
@@ -2022,119 +2178,143 @@
           false,
           "£199.99"
         ],
-        "FI": [
+        "DE": [
           "EUR",
           249.99,
           false,
           "249,99 €"
         ],
-        "FJ": [
-          "USD",
-          214.99,
-          false,
-          "USD 214.99"
-        ],
-        "GA": [
-          "USD",
-          214.99,
-          false,
-          "USD 214.99"
-        ],
-        "GR": [
+        "FR": [
           "EUR",
           249.99,
           false,
           "249,99 €"
         ],
-        "GT": [
-          "USD",
-          214.99,
-          false,
-          "USD 214.99"
-        ],
-        "GY": [
-          "USD",
-          214.99,
-          false,
-          "USD 214.99"
-        ],
-        "HN": [
-          "USD",
-          214.99,
-          false,
-          "USD 214.99"
-        ],
-        "HR": [
-          "EUR",
-          249.99,
-          false,
-          "249,99 €"
-        ],
-        "IE": [
-          "EUR",
-          249.99,
-          false,
-          "€249.99"
-        ],
-        "IQ": [
+        "OM": [
           "USD",
           214.99,
           false,
           "$214.99"
         ],
-        "IS": [
+        "PG": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "PT": [
+          "EUR",
+          249.99,
+          false,
+          "249,99 €"
+        ],
+        "PW": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "PY": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "QA": [
+          "QAR",
+          799.99,
+          false,
+          "QAR 799.99"
+        ],
+        "RS": [
+          "EUR",
+          249.99,
+          false,
+          "249,99 €"
+        ],
+        "RW": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "SB": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "SC": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "SI": [
+          "EUR",
+          249.99,
+          false,
+          "249,99 €"
+        ],
+        "SK": [
+          "EUR",
+          249.99,
+          false,
+          "249,99 €"
+        ],
+        "SL": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "SN": [
           "USD",
           249.99,
           false,
           "USD 249.99"
         ],
-        "JM": [
+        "SV": [
           "USD",
           214.99,
           false,
           "USD 214.99"
         ],
-        "JO": [
+        "SZ": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "TC": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "TD": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "TJ": [
+          "USD",
+          229.99,
+          false,
+          "USD 229.99"
+        ],
+        "TM": [
+          "USD",
+          214.99,
+          false,
+          "USD 214.99"
+        ],
+        "TN": [
           "USD",
           214.99,
           false,
           "$214.99"
-        ],
-        "KG": [
-          "USD",
-          229.99,
-          false,
-          "USD 229.99"
-        ],
-        "KH": [
-          "USD",
-          229.99,
-          false,
-          "USD 229.99"
-        ],
-        "KN": [
-          "USD",
-          214.99,
-          false,
-          "USD 214.99"
-        ],
-        "KW": [
-          "USD",
-          214.99,
-          false,
-          "$214.99"
-        ],
-        "KY": [
-          "USD",
-          214.99,
-          false,
-          "USD 214.99"
-        ],
-        "LA": [
-          "USD",
-          229.99,
-          false,
-          "USD 229.99"
         ]
       },
       "claude-max-5x": {
@@ -2276,119 +2456,149 @@
           false,
           "£119.99"
         ],
-        "FI": [
+        "DE": [
           "EUR",
           149.99,
           false,
           "149,99 €"
         ],
-        "FJ": [
-          "USD",
-          124.99,
-          false,
-          "USD 124.99"
-        ],
-        "GA": [
-          "USD",
-          124.99,
-          false,
-          "USD 124.99"
-        ],
-        "GR": [
+        "FR": [
           "EUR",
           149.99,
           false,
           "149,99 €"
         ],
-        "GT": [
-          "USD",
-          124.99,
-          false,
-          "USD 124.99"
-        ],
-        "GY": [
-          "USD",
-          124.99,
-          false,
-          "USD 124.99"
-        ],
-        "HN": [
-          "USD",
-          124.99,
-          false,
-          "USD 124.99"
-        ],
-        "HR": [
-          "EUR",
-          149.99,
-          false,
-          "149,99 €"
-        ],
-        "IE": [
-          "EUR",
-          149.99,
-          false,
-          "€149.99"
-        ],
-        "IQ": [
+        "OM": [
           "USD",
           124.99,
           false,
           "$124.99"
         ],
-        "IS": [
+        "PG": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "PT": [
+          "EUR",
+          149.99,
+          false,
+          "149,99 €"
+        ],
+        "PW": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "PY": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "QA": [
+          "QAR",
+          499.99,
+          false,
+          "QAR 499.99"
+        ],
+        "RS": [
+          "EUR",
+          149.99,
+          false,
+          "149,99 €"
+        ],
+        "RW": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "SB": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "SC": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "SI": [
+          "EUR",
+          149.99,
+          false,
+          "149,99 €"
+        ],
+        "SK": [
+          "EUR",
+          149.99,
+          false,
+          "149,99 €"
+        ],
+        "SL": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "SN": [
           "USD",
           149.99,
           false,
           "USD 149.99"
         ],
-        "JM": [
+        "SR": [
+          "USD",
+          129.99,
+          false,
+          "USD 129.99"
+        ],
+        "SV": [
           "USD",
           124.99,
           false,
           "USD 124.99"
         ],
-        "JO": [
+        "SZ": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "TC": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "TD": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "TJ": [
+          "USD",
+          129.99,
+          false,
+          "USD 129.99"
+        ],
+        "TM": [
+          "USD",
+          124.99,
+          false,
+          "USD 124.99"
+        ],
+        "TN": [
           "USD",
           124.99,
           false,
           "$124.99"
-        ],
-        "KG": [
-          "USD",
-          129.99,
-          false,
-          "USD 129.99"
-        ],
-        "KH": [
-          "USD",
-          129.99,
-          false,
-          "USD 129.99"
-        ],
-        "KN": [
-          "USD",
-          124.99,
-          false,
-          "USD 124.99"
-        ],
-        "KW": [
-          "USD",
-          124.99,
-          false,
-          "$124.99"
-        ],
-        "KY": [
-          "USD",
-          124.99,
-          false,
-          "USD 124.99"
-        ],
-        "LA": [
-          "USD",
-          129.99,
-          false,
-          "USD 129.99"
         ]
       },
       "claude-ultra-20x": {
@@ -2530,113 +2740,119 @@
           false,
           "£249.99"
         ],
-        "FI": [
+        "DE": [
           "EUR",
           299.99,
           false,
           "299,99 €"
         ],
-        "FJ": [
-          "USD",
-          249.99,
-          false,
-          "USD 249.99"
-        ],
-        "GA": [
-          "USD",
-          249.99,
-          false,
-          "USD 249.99"
-        ],
-        "GR": [
+        "FR": [
           "EUR",
           299.99,
           false,
           "299,99 €"
         ],
-        "GT": [
+        "OM": [
           "USD",
           249.99,
           false,
-          "USD 249.99"
+          "$249.99"
         ],
-        "GW": [
-          "USD",
-          249.99,
-          false,
-          "USD 249.99"
-        ],
-        "GY": [
-          "USD",
-          249.99,
-          false,
-          "USD 249.99"
-        ],
-        "HN": [
-          "USD",
-          249.99,
-          false,
-          "USD 249.99"
-        ],
-        "HR": [
+        "PT": [
           "EUR",
           299.99,
           false,
           "299,99 €"
         ],
-        "IE": [
-          "EUR",
-          299.99,
-          false,
-          "€299.99"
-        ],
-        "IQ": [
-          "USD",
-          249.99,
-          false,
-          "$249.99"
-        ],
-        "IS": [
-          "USD",
-          299.99,
-          false,
-          "USD 299.99"
-        ],
-        "JM": [
+        "PW": [
           "USD",
           249.99,
           false,
           "USD 249.99"
         ],
-        "JO": [
+        "PY": [
+          "USD",
+          249.99,
+          false,
+          "USD 249.99"
+        ],
+        "QA": [
+          "QAR",
+          999.99,
+          false,
+          "QAR 999.99"
+        ],
+        "RS": [
+          "EUR",
+          299.99,
+          false,
+          "299,99 €"
+        ],
+        "SB": [
+          "USD",
+          249.99,
+          false,
+          "USD 249.99"
+        ],
+        "SC": [
+          "USD",
+          249.99,
+          false,
+          "USD 249.99"
+        ],
+        "SI": [
+          "EUR",
+          299.99,
+          false,
+          "299,99 €"
+        ],
+        "SK": [
+          "EUR",
+          299.99,
+          false,
+          "299,99 €"
+        ],
+        "SN": [
+          "USD",
+          299.99,
+          false,
+          "USD 299.99"
+        ],
+        "SR": [
+          "USD",
+          299.99,
+          false,
+          "USD 299.99"
+        ],
+        "SV": [
+          "USD",
+          249.99,
+          false,
+          "USD 249.99"
+        ],
+        "TD": [
+          "USD",
+          249.99,
+          false,
+          "USD 249.99"
+        ],
+        "TJ": [
+          "USD",
+          299.99,
+          false,
+          "USD 299.99"
+        ],
+        "TM": [
+          "USD",
+          249.99,
+          false,
+          "USD 249.99"
+        ],
+        "TN": [
           "USD",
           249.99,
           false,
           "$249.99"
-        ],
-        "KG": [
-          "USD",
-          299.99,
-          false,
-          "USD 299.99"
-        ],
-        "KH": [
-          "USD",
-          299.99,
-          false,
-          "USD 299.99"
-        ],
-        "KW": [
-          "USD",
-          249.99,
-          false,
-          "$249.99"
-        ],
-        "LA": [
-          "USD",
-          299.99,
-          false,
-          "USD 299.99"
         ]
       }
     },
@@ -2786,143 +3002,131 @@
           false,
           "4,99 €"
         ],
-        "FR": [
-          "EUR",
-          4.99,
-          false,
-          "4,99 €"
-        ],
-        "IT": [
-          "EUR",
-          4.99,
-          false,
-          "4,99 €"
-        ],
-        "ES": [
-          "EUR",
-          4.99,
-          false,
-          "4,99 €"
-        ],
-        "EC": [
+        "PA": [
           "USD",
           4.99,
           false,
           "USD 4.99"
         ],
-        "FI": [
+        "PG": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "PT": [
           "EUR",
           4.99,
           false,
           "4,99 €"
         ],
-        "FJ": [
+        "PY": [
           "USD",
           4.99,
           false,
           "USD 4.99"
         ],
-        "GM": [
+        "QA": [
+          "QAR",
+          18.49,
+          false,
+          "QAR 18.49"
+        ],
+        "RS": [
+          "EUR",
+          4.69,
+          false,
+          "4,69 €"
+        ],
+        "RW": [
           "USD",
           4.99,
           false,
           "USD 4.99"
         ],
-        "GR": [
+        "SB": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "SI": [
           "EUR",
           4.99,
           false,
           "4,99 €"
         ],
-        "GT": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "GY": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "HN": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "HR": [
+        "SK": [
           "EUR",
           4.99,
           false,
           "4,99 €"
         ],
-        "IE": [
-          "EUR",
+        "SL": [
+          "USD",
           4.99,
           false,
-          "€4.99"
+          "USD 4.99"
         ],
-        "IQ": [
+        "SN": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "SR": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "ST": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "SV": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "SZ": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "TC": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "TD": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "TJ": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "TM": [
+          "USD",
+          4.99,
+          false,
+          "USD 4.99"
+        ],
+        "TN": [
           "USD",
           4.99,
           false,
           "$4.99"
-        ],
-        "IS": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "JM": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "JO": [
-          "USD",
-          4.99,
-          false,
-          "$4.99"
-        ],
-        "KG": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "KH": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "KN": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "KW": [
-          "USD",
-          4.99,
-          false,
-          "$4.99"
-        ],
-        "KY": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "LA": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
         ]
       },
       "gemini-pro-m": {
@@ -3076,145 +3280,139 @@
           false,
           "21,99 €"
         ],
-        "FR": [
+        "PA": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "PG": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "PT": [
           "EUR",
           21.99,
           false,
           "21,99 €"
         ],
-        "IT": [
+        "PW": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "PY": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "QA": [
+          "QAR",
+          73,
+          false,
+          "QAR 73.00"
+        ],
+        "RS": [
+          "EUR",
+          18.9,
+          false,
+          "18,90 €"
+        ],
+        "RW": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "SB": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "SI": [
           "EUR",
           21.99,
           false,
           "21,99 €"
         ],
-        "ES": [
+        "SK": [
           "EUR",
           21.99,
           false,
           "21,99 €"
         ],
-        "EC": [
+        "SL": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "FI": [
-          "EUR",
-          22.99,
-          false,
-          "22,99 €"
-        ],
-        "FJ": [
+        "SN": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "GM": [
+        "SR": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "GR": [
-          "EUR",
-          22.99,
-          false,
-          "22,99 €"
-        ],
-        "GT": [
+        "ST": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "GW": [
+        "SV": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "GY": [
+        "SZ": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "HN": [
+        "TC": [
           "USD",
           19.99,
           false,
           "USD 19.99"
         ],
-        "HR": [
-          "EUR",
-          22.99,
+        "TD": [
+          "USD",
+          19.99,
           false,
-          "22,99 €"
+          "USD 19.99"
         ],
-        "IE": [
-          "EUR",
-          21.99,
+        "TJ": [
+          "USD",
+          19.99,
           false,
-          "€21.99"
+          "USD 19.99"
         ],
-        "IQ": [
+        "TM": [
+          "USD",
+          19.99,
+          false,
+          "USD 19.99"
+        ],
+        "TN": [
           "USD",
           19.99,
           false,
           "$19.99"
         ],
-        "IS": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "JM": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "JO": [
-          "USD",
-          19.99,
-          false,
-          "$19.99"
-        ],
-        "KG": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "KH": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "KN": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "KW": [
-          "USD",
-          19.99,
-          false,
-          "$19.99"
-        ],
-        "KY": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "LA": [
+        "TO": [
           "USD",
           19.99,
           false,
@@ -3300,103 +3498,109 @@
           false,
           "219,99 €"
         ],
-        "FI": [
+        "PA": [
+          "USD",
+          199.99,
+          false,
+          "USD 199.99"
+        ],
+        "PG": [
+          "USD",
+          199.99,
+          false,
+          "USD 199.99"
+        ],
+        "PW": [
+          "USD",
+          199.99,
+          false,
+          "USD 199.99"
+        ],
+        "QA": [
+          "QAR",
+          750,
+          false,
+          "QAR 750.00"
+        ],
+        "RS": [
           "EUR",
-          229.99,
+          189.99,
           false,
-          "229,99 €"
+          "189,99 €"
         ],
-        "FJ": [
+        "SB": [
           "USD",
           199.99,
           false,
           "USD 199.99"
         ],
-        "GM": [
+        "SC": [
           "USD",
-          199.99,
+          99.99,
           false,
-          "USD 199.99"
+          "USD 99.99"
         ],
-        "GR": [
-          "EUR",
-          229.99,
-          false,
-          "229,99 €"
-        ],
-        "GT": [
-          "USD",
-          199.99,
-          false,
-          "USD 199.99"
-        ],
-        "GW": [
-          "USD",
-          199.99,
-          false,
-          "USD 199.99"
-        ],
-        "GY": [
-          "USD",
-          199.99,
-          false,
-          "USD 199.99"
-        ],
-        "HR": [
-          "EUR",
-          229.99,
-          false,
-          "229,99 €"
-        ],
-        "IE": [
+        "SI": [
           "EUR",
           219.99,
           false,
-          "€219.99"
+          "219,99 €"
         ],
-        "IQ": [
-          "USD",
-          199.99,
+        "SK": [
+          "EUR",
+          219.99,
           false,
-          "$199.99"
+          "219,99 €"
         ],
-        "IS": [
-          "USD",
-          199.99,
-          false,
-          "USD 199.99"
-        ],
-        "JM": [
+        "SL": [
           "USD",
           199.99,
           false,
           "USD 199.99"
         ],
-        "JO": [
-          "USD",
-          199.99,
-          false,
-          "$199.99"
-        ],
-        "KG": [
+        "SR": [
           "USD",
           199.99,
           false,
           "USD 199.99"
         ],
-        "KN": [
+        "ST": [
           "USD",
           199.99,
           false,
           "USD 199.99"
         ],
-        "KW": [
+        "SZ": [
           "USD",
           199.99,
           false,
-          "$199.99"
+          "USD 199.99"
         ],
-        "KY": [
+        "TC": [
+          "USD",
+          199.99,
+          false,
+          "USD 199.99"
+        ],
+        "TD": [
+          "USD",
+          199.99,
+          false,
+          "USD 199.99"
+        ],
+        "TJ": [
+          "USD",
+          199.99,
+          false,
+          "USD 199.99"
+        ],
+        "TM": [
+          "USD",
+          199.99,
+          false,
+          "USD 199.99"
+        ],
+        "TO": [
           "USD",
           199.99,
           false,
@@ -3550,145 +3754,151 @@
           false,
           "10,00 €"
         ],
-        "EE": [
+        "FR": [
           "EUR",
           10,
           false,
           "10,00 €"
         ],
-        "FI": [
+        "IT": [
           "EUR",
           10,
           false,
           "10,00 €"
         ],
-        "FJ": [
+        "PA": [
           "USD",
           10,
           false,
           "USD 10.00"
         ],
-        "FM": [
+        "PG": [
           "USD",
           10,
           false,
           "USD 10.00"
         ],
-        "GA": [
-          "USD",
-          10,
-          false,
-          "USD 10.00"
-        ],
-        "GD": [
-          "USD",
-          10,
-          false,
-          "USD 10.00"
-        ],
-        "GM": [
-          "USD",
-          10,
-          false,
-          "USD 10.00"
-        ],
-        "GR": [
+        "PT": [
           "EUR",
           10,
           false,
           "10,00 €"
         ],
-        "GT": [
+        "PW": [
           "USD",
           10,
           false,
           "USD 10.00"
         ],
-        "GW": [
+        "PY": [
           "USD",
           10,
           false,
           "USD 10.00"
         ],
-        "GY": [
-          "USD",
-          10,
+        "QA": [
+          "QAR",
+          39.99,
           false,
-          "USD 10.00"
+          "QAR 39.99"
         ],
-        "HN": [
-          "USD",
-          10,
-          false,
-          "USD 10.00"
-        ],
-        "HR": [
+        "RS": [
           "EUR",
           10,
           false,
           "10,00 €"
         ],
-        "IE": [
+        "RW": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "SB": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "SI": [
           "EUR",
           10,
           false,
-          "€10.00"
+          "10,00 €"
         ],
-        "IS": [
+        "SK": [
+          "EUR",
+          10,
+          false,
+          "10,00 €"
+        ],
+        "SL": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "SN": [
           "USD",
           12,
           false,
           "USD 12.00"
         ],
-        "JM": [
+        "SR": [
           "USD",
           10,
           false,
           "USD 10.00"
         ],
-        "JO": [
+        "ST": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "SV": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "SZ": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "TC": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "TD": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "TJ": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "TM": [
+          "USD",
+          10,
+          false,
+          "USD 10.00"
+        ],
+        "TN": [
           "USD",
           10,
           false,
           "$10.00"
         ],
-        "KG": [
-          "USD",
-          10,
-          false,
-          "USD 10.00"
-        ],
-        "KH": [
-          "USD",
-          10,
-          false,
-          "USD 10.00"
-        ],
-        "KN": [
-          "USD",
-          10,
-          false,
-          "USD 10.00"
-        ],
-        "KW": [
-          "USD",
-          10,
-          false,
-          "$10.00"
-        ],
-        "KY": [
-          "USD",
-          10,
-          false,
-          "USD 10.00"
-        ],
-        "LA": [
-          "USD",
-          10,
-          false,
-          "USD 10.00"
-        ],
-        "LC": [
+        "TO": [
           "USD",
           10,
           false,
@@ -3846,139 +4056,151 @@
           false,
           "35,00 €"
         ],
-        "EE": [
+        "FR": [
           "EUR",
           35,
           false,
           "35,00 €"
         ],
-        "FI": [
+        "IT": [
           "EUR",
           35,
           false,
           "35,00 €"
         ],
-        "FJ": [
+        "PA": [
           "USD",
           30,
           false,
           "USD 30.00"
         ],
-        "GA": [
+        "PG": [
           "USD",
           30,
           false,
           "USD 30.00"
         ],
-        "GD": [
-          "USD",
-          30,
-          false,
-          "USD 30.00"
-        ],
-        "GM": [
-          "USD",
-          30,
-          false,
-          "USD 30.00"
-        ],
-        "GR": [
+        "PT": [
           "EUR",
           35,
           false,
           "35,00 €"
         ],
-        "GT": [
+        "PW": [
           "USD",
           30,
           false,
           "USD 30.00"
         ],
-        "GW": [
+        "PY": [
           "USD",
           30,
           false,
           "USD 30.00"
         ],
-        "GY": [
-          "USD",
-          30,
+        "QA": [
+          "QAR",
+          99.99,
           false,
-          "USD 30.00"
+          "QAR 99.99"
         ],
-        "HN": [
-          "USD",
-          30,
-          false,
-          "USD 30.00"
-        ],
-        "HR": [
+        "RS": [
           "EUR",
           35,
           false,
           "35,00 €"
         ],
-        "IE": [
+        "RW": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "SB": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "SC": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "SI": [
           "EUR",
           35,
           false,
-          "€35.00"
+          "35,00 €"
         ],
-        "IS": [
+        "SK": [
+          "EUR",
+          35,
+          false,
+          "35,00 €"
+        ],
+        "SL": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "SN": [
           "USD",
           40,
           false,
           "USD 40.00"
         ],
-        "JM": [
+        "SR": [
           "USD",
           30,
           false,
           "USD 30.00"
         ],
-        "JO": [
+        "SV": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "SZ": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "TC": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "TD": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "TJ": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "TM": [
+          "USD",
+          30,
+          false,
+          "USD 30.00"
+        ],
+        "TN": [
           "USD",
           30,
           false,
           "$30.00"
         ],
-        "KG": [
-          "USD",
-          30,
-          false,
-          "USD 30.00"
-        ],
-        "KH": [
-          "USD",
-          30,
-          false,
-          "USD 30.00"
-        ],
-        "KN": [
-          "USD",
-          30,
-          false,
-          "USD 30.00"
-        ],
-        "KW": [
-          "USD",
-          30,
-          false,
-          "$30.00"
-        ],
-        "KY": [
-          "USD",
-          30,
-          false,
-          "USD 30.00"
-        ],
-        "LA": [
-          "USD",
-          30,
-          false,
-          "USD 30.00"
-        ],
-        "LC": [
+        "TO": [
           "USD",
           30,
           false,
@@ -4136,89 +4358,101 @@
           false,
           "349,00 €"
         ],
-        "EE": [
+        "FR": [
           "EUR",
           349,
           false,
           "349,00 €"
         ],
-        "FI": [
+        "IT": [
           "EUR",
           349,
           false,
           "349,00 €"
         ],
-        "GR": [
-          "EUR",
-          349,
-          false,
-          "349,00 €"
-        ],
-        "GT": [
+        "PA": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "GY": [
+        "PG": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "HN": [
-          "USD",
-          300,
-          false,
-          "USD 300.00"
-        ],
-        "HR": [
+        "PT": [
           "EUR",
           349,
           false,
           "349,00 €"
         ],
-        "IE": [
+        "PY": [
+          "USD",
+          300,
+          false,
+          "USD 300.00"
+        ],
+        "QA": [
+          "QAR",
+          999.99,
+          false,
+          "QAR 999.99"
+        ],
+        "RS": [
           "EUR",
           349,
           false,
-          "€349.00"
+          "349,00 €"
         ],
-        "IS": [
+        "RW": [
+          "USD",
+          300,
+          false,
+          "USD 300.00"
+        ],
+        "SC": [
+          "USD",
+          300,
+          false,
+          "USD 300.00"
+        ],
+        "SI": [
+          "EUR",
+          349,
+          false,
+          "349,00 €"
+        ],
+        "SK": [
+          "EUR",
+          349,
+          false,
+          "349,00 €"
+        ],
+        "SN": [
           "USD",
           400,
           false,
           "USD 400.00"
         ],
-        "JM": [
+        "SV": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "JO": [
-          "USD",
-          300,
-          false,
-          "$300.00"
-        ],
-        "KG": [
+        "TJ": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "KH": [
+        "TM": [
           "USD",
           300,
           false,
           "USD 300.00"
-        ],
-        "KW": [
-          "USD",
-          300,
-          false,
-          "$300.00"
         ]
       },
       "grok-plus-m": {
@@ -4372,145 +4606,151 @@
           false,
           "100,00 €"
         ],
-        "EE": [
+        "FR": [
           "EUR",
           100,
           false,
           "100,00 €"
         ],
-        "FI": [
+        "IT": [
           "EUR",
           100,
           false,
           "100,00 €"
         ],
-        "FJ": [
+        "PA": [
           "USD",
           100,
           false,
           "USD 100.00"
         ],
-        "FM": [
+        "PG": [
           "USD",
           100,
           false,
           "USD 100.00"
         ],
-        "GA": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "GD": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "GM": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "GR": [
+        "PT": [
           "EUR",
           100,
           false,
           "100,00 €"
         ],
-        "GT": [
+        "PW": [
           "USD",
           100,
           false,
           "USD 100.00"
         ],
-        "GW": [
+        "PY": [
           "USD",
           100,
           false,
           "USD 100.00"
         ],
-        "GY": [
-          "USD",
-          100,
+        "QA": [
+          "QAR",
+          399.99,
           false,
-          "USD 100.00"
+          "QAR 399.99"
         ],
-        "HN": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "HR": [
+        "RS": [
           "EUR",
           100,
           false,
           "100,00 €"
         ],
-        "IE": [
+        "RW": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SB": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SI": [
           "EUR",
           100,
           false,
-          "€100.00"
+          "100,00 €"
         ],
-        "IS": [
+        "SK": [
+          "EUR",
+          100,
+          false,
+          "100,00 €"
+        ],
+        "SL": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SN": [
           "USD",
           119,
           false,
           "USD 119.00"
         ],
-        "JM": [
+        "SR": [
           "USD",
           100,
           false,
           "USD 100.00"
         ],
-        "JO": [
+        "ST": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SV": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "SZ": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TC": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TD": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TJ": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TM": [
+          "USD",
+          100,
+          false,
+          "USD 100.00"
+        ],
+        "TN": [
           "USD",
           100,
           false,
           "$100.00"
         ],
-        "KG": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "KH": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "KN": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "KW": [
-          "USD",
-          100,
-          false,
-          "$100.00"
-        ],
-        "KY": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "LA": [
-          "USD",
-          100,
-          false,
-          "USD 100.00"
-        ],
-        "LC": [
+        "TO": [
           "USD",
           100,
           false,
@@ -4668,115 +4908,103 @@
           false,
           "349,00 €"
         ],
-        "EE": [
+        "FR": [
           "EUR",
           349,
           false,
           "349,00 €"
         ],
-        "FI": [
+        "IT": [
           "EUR",
           349,
           false,
           "349,00 €"
         ],
-        "FJ": [
+        "PA": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "FM": [
+        "PG": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "GR": [
+        "PT": [
           "EUR",
           349,
           false,
           "349,00 €"
         ],
-        "GT": [
+        "PY": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "GY": [
-          "USD",
-          300,
+        "QA": [
+          "QAR",
+          999.99,
           false,
-          "USD 300.00"
+          "QAR 999.99"
         ],
-        "HN": [
-          "USD",
-          300,
-          false,
-          "USD 300.00"
-        ],
-        "HR": [
+        "RS": [
           "EUR",
           349,
           false,
           "349,00 €"
         ],
-        "IE": [
+        "SC": [
+          "USD",
+          300,
+          false,
+          "USD 300.00"
+        ],
+        "SI": [
           "EUR",
           349,
           false,
-          "€349.00"
+          "349,00 €"
         ],
-        "IS": [
-          "USD",
-          400,
+        "SK": [
+          "EUR",
+          349,
           false,
-          "USD 400.00"
+          "349,00 €"
         ],
-        "JM": [
-          "USD",
-          300,
-          false,
-          "USD 300.00"
-        ],
-        "JO": [
-          "USD",
-          300,
-          false,
-          "$300.00"
-        ],
-        "KG": [
+        "SL": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "KH": [
+        "ST": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "KW": [
-          "USD",
-          300,
-          false,
-          "$300.00"
-        ],
-        "KY": [
+        "SV": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "LA": [
+        "SZ": [
           "USD",
           300,
           false,
           "USD 300.00"
         ],
-        "LC": [
+        "TC": [
+          "USD",
+          300,
+          false,
+          "USD 300.00"
+        ],
+        "TJ": [
           "USD",
           300,
           false,
@@ -4942,157 +5170,151 @@
           false,
           "22,00 €"
         ],
-        "DZ": [
-          "USD",
-          20,
-          false,
-          "$20.00"
-        ],
-        "EC": [
+        "PA": [
           "USD",
           20,
           false,
           "USD 20.00"
         ],
-        "EE": [
+        "PG": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "PT": [
           "EUR",
           22,
           false,
           "22,00 €"
         ],
-        "FI": [
+        "PW": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "PY": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "QA": [
+          "QAR",
+          69.99,
+          false,
+          "QAR 69.99"
+        ],
+        "RS": [
           "EUR",
           22,
           false,
           "22,00 €"
         ],
-        "FM": [
+        "RW": [
           "USD",
           20,
           false,
           "USD 20.00"
         ],
-        "GA": [
+        "SB": [
           "USD",
           20,
           false,
           "USD 20.00"
         ],
-        "GE": [
+        "SC": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "SI": [
+          "EUR",
+          22,
+          false,
+          "22,00 €"
+        ],
+        "SK": [
+          "EUR",
+          22,
+          false,
+          "22,00 €"
+        ],
+        "SL": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "SN": [
           "USD",
           25,
           false,
           "USD 25.00"
         ],
-        "GM": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "GR": [
-          "EUR",
-          22,
-          false,
-          "22,00 €"
-        ],
-        "GT": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "GW": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "GY": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "HN": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "HR": [
-          "EUR",
-          22,
-          false,
-          "22,00 €"
-        ],
-        "IE": [
-          "EUR",
-          22,
-          false,
-          "€22.00"
-        ],
-        "IQ": [
-          "USD",
-          20,
-          false,
-          "$20.00"
-        ],
-        "IS": [
-          "USD",
-          25,
-          false,
-          "USD 25.00"
-        ],
-        "JM": [
-          "USD",
-          20,
-          false,
-          "USD 20.00"
-        ],
-        "JO": [
-          "USD",
-          20,
-          false,
-          "$20.00"
-        ],
-        "KG": [
+        "SR": [
           "USD",
           22,
           false,
           "USD 22.00"
         ],
-        "KH": [
-          "USD",
-          22,
-          false,
-          "USD 22.00"
-        ],
-        "KN": [
+        "ST": [
           "USD",
           20,
           false,
           "USD 20.00"
         ],
-        "KW": [
+        "SV": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "SZ": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "TC": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "TD": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "TJ": [
+          "USD",
+          22,
+          false,
+          "USD 22.00"
+        ],
+        "TM": [
+          "USD",
+          20,
+          false,
+          "USD 20.00"
+        ],
+        "TN": [
           "USD",
           20,
           false,
           "$20.00"
         ],
-        "KY": [
+        "TO": [
           "USD",
           20,
           false,
           "USD 20.00"
         ],
-        "LA": [
-          "USD",
-          22,
-          false,
-          "USD 22.00"
-        ],
-        "LC": [
+        "TT": [
           "USD",
           20,
           false,
@@ -5256,157 +5478,151 @@
           false,
           "229,00 €"
         ],
-        "DZ": [
-          "USD",
-          200,
-          false,
-          "$200.00"
-        ],
-        "EC": [
+        "PA": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "EE": [
+        "PG": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "PT": [
           "EUR",
           229,
           false,
           "229,00 €"
         ],
-        "FI": [
+        "PW": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "PY": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "QA": [
+          "QAR",
+          699.99,
+          false,
+          "QAR 699.99"
+        ],
+        "RS": [
           "EUR",
           229,
           false,
           "229,00 €"
         ],
-        "FM": [
+        "RW": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "GA": [
+        "SB": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "GE": [
+        "SC": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "SI": [
+          "EUR",
+          229,
+          false,
+          "229,00 €"
+        ],
+        "SK": [
+          "EUR",
+          229,
+          false,
+          "229,00 €"
+        ],
+        "SL": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "SN": [
           "USD",
           250,
           false,
           "USD 250.00"
         ],
-        "GM": [
+        "SR": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "GR": [
-          "EUR",
-          229,
-          false,
-          "229,00 €"
-        ],
-        "GT": [
+        "ST": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "GW": [
+        "SV": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "GY": [
+        "SZ": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "HN": [
+        "TC": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "HR": [
-          "EUR",
-          229,
+        "TD": [
+          "USD",
+          200,
           false,
-          "229,00 €"
+          "USD 200.00"
         ],
-        "IE": [
-          "EUR",
-          229,
+        "TJ": [
+          "USD",
+          200,
           false,
-          "€229.00"
+          "USD 200.00"
         ],
-        "IQ": [
+        "TM": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "TN": [
           "USD",
           200,
           false,
           "$200.00"
         ],
-        "IS": [
-          "USD",
-          250,
-          false,
-          "USD 250.00"
-        ],
-        "JM": [
+        "TO": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "JO": [
-          "USD",
-          200,
-          false,
-          "$200.00"
-        ],
-        "KG": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "KH": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "KN": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "KW": [
-          "USD",
-          200,
-          false,
-          "$200.00"
-        ],
-        "KY": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "LA": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "LC": [
+        "TT": [
           "USD",
           200,
           false,
@@ -5564,103 +5780,79 @@
           false,
           "229,00 €"
         ],
-        "EC": [
+        "PA": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "EE": [
+        "PT": [
           "EUR",
           229,
           false,
           "229,00 €"
         ],
-        "FI": [
-          "EUR",
-          229,
-          false,
-          "229,00 €"
-        ],
-        "GA": [
+        "PW": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "GE": [
+        "PY": [
+          "USD",
+          200,
+          false,
+          "USD 200.00"
+        ],
+        "QA": [
+          "QAR",
+          699.99,
+          false,
+          "QAR 699.99"
+        ],
+        "RS": [
+          "EUR",
+          229,
+          false,
+          "229,00 €"
+        ],
+        "SI": [
+          "EUR",
+          229,
+          false,
+          "229,00 €"
+        ],
+        "SK": [
+          "EUR",
+          229,
+          false,
+          "229,00 €"
+        ],
+        "SN": [
           "USD",
           250,
           false,
           "USD 250.00"
         ],
-        "GR": [
-          "EUR",
-          229,
-          false,
-          "229,00 €"
-        ],
-        "GT": [
+        "SR": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "HN": [
+        "ST": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "HR": [
-          "EUR",
-          229,
-          false,
-          "229,00 €"
-        ],
-        "IQ": [
-          "USD",
-          200,
-          false,
-          "$200.00"
-        ],
-        "IS": [
-          "USD",
-          250,
-          false,
-          "USD 250.00"
-        ],
-        "JM": [
+        "SV": [
           "USD",
           200,
           false,
           "USD 200.00"
         ],
-        "JO": [
-          "USD",
-          200,
-          false,
-          "$200.00"
-        ],
-        "KG": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "KH": [
-          "USD",
-          200,
-          false,
-          "USD 200.00"
-        ],
-        "KW": [
-          "USD",
-          200,
-          false,
-          "$200.00"
-        ],
-        "KY": [
+        "TJ": [
           "USD",
           200,
           false,
@@ -5796,49 +5988,37 @@
           false,
           "5,99 €"
         ],
-        "EE": [
+        "FR": [
           "EUR",
           5.99,
           false,
           "5,99 €"
         ],
-        "FI": [
+        "PT": [
           "EUR",
           5.99,
           false,
           "5,99 €"
         ],
-        "GR": [
+        "RS": [
           "EUR",
           5.99,
           false,
           "5,99 €"
         ],
-        "HR": [
+        "SI": [
           "EUR",
           5.99,
           false,
           "5,99 €"
         ],
-        "IE": [
+        "SK": [
           "EUR",
           5.99,
           false,
-          "€5.99"
+          "5,99 €"
         ],
-        "IS": [
-          "USD",
-          5.99,
-          false,
-          "USD 5.99"
-        ],
-        "KG": [
-          "USD",
-          4.99,
-          false,
-          "USD 4.99"
-        ],
-        "KH": [
+        "TJ": [
           "USD",
           4.99,
           false,
@@ -5972,49 +6152,37 @@
           false,
           "22,99 €"
         ],
-        "EE": [
+        "FR": [
           "EUR",
           22.99,
           false,
           "22,99 €"
         ],
-        "FI": [
+        "PT": [
           "EUR",
           22.99,
           false,
           "22,99 €"
         ],
-        "GR": [
+        "RS": [
           "EUR",
           22.99,
           false,
           "22,99 €"
         ],
-        "HR": [
+        "SI": [
           "EUR",
           22.99,
           false,
           "22,99 €"
         ],
-        "IE": [
+        "SK": [
           "EUR",
           22.99,
           false,
-          "€22.99"
+          "22,99 €"
         ],
-        "IS": [
-          "USD",
-          22.99,
-          false,
-          "USD 22.99"
-        ],
-        "KG": [
-          "USD",
-          19.99,
-          false,
-          "USD 19.99"
-        ],
-        "KH": [
+        "TJ": [
           "USD",
           19.99,
           false,
@@ -6148,49 +6316,37 @@
           false,
           "229,99 €"
         ],
-        "EE": [
+        "FR": [
           "EUR",
           229.99,
           false,
           "229,99 €"
         ],
-        "FI": [
+        "PT": [
           "EUR",
           229.99,
           false,
           "229,99 €"
         ],
-        "GR": [
+        "RS": [
           "EUR",
           229.99,
           false,
           "229,99 €"
         ],
-        "HR": [
+        "SI": [
           "EUR",
           229.99,
           false,
           "229,99 €"
         ],
-        "IE": [
+        "SK": [
           "EUR",
           229.99,
           false,
-          "€229.99"
+          "229,99 €"
         ],
-        "IS": [
-          "USD",
-          229.99,
-          false,
-          "USD 229.99"
-        ],
-        "KG": [
-          "USD",
-          199.99,
-          false,
-          "USD 199.99"
-        ],
-        "KH": [
+        "TJ": [
           "USD",
           199.99,
           false,
@@ -6451,9 +6607,9 @@
       },
       "TR": {
         "currency": "TRY",
-        "minAmount": 249.99,
-        "maxAmount": 26499,
-        "rawRange": "TRY 249.99 - TRY 26,499.00"
+        "minAmount": 999.99,
+        "maxAmount": 12999.99,
+        "rawRange": "TRY 999.99 - TRY 12,999.99"
       },
       "IN": {
         "currency": "INR",
@@ -6571,9 +6727,9 @@
       },
       "NZ": {
         "currency": "USD",
-        "minAmount": 40,
-        "maxAmount": 500,
-        "rawRange": "$40.00 - $500.00"
+        "minAmount": 9.79,
+        "maxAmount": 949.99,
+        "rawRange": "$9.79 - $949.99"
       },
       "BR": {
         "currency": "BRL",
@@ -6627,15 +6783,15 @@
     "gemini": {
       "US": {
         "currency": "USD",
-        "minAmount": 0.05,
-        "maxAmount": 999.99,
-        "rawRange": "$0.05 - $999.99"
+        "minAmount": 0.89,
+        "maxAmount": 499.99,
+        "rawRange": "$0.89 - $499.99"
       },
       "US-TX": {
         "currency": "USD",
-        "minAmount": 0.05,
-        "maxAmount": 999.99,
-        "rawRange": "$0.05 - $999.99"
+        "minAmount": 0.89,
+        "maxAmount": 499.99,
+        "rawRange": "$0.89 - $499.99"
       },
       "CA": {
         "currency": "USD",
@@ -6729,9 +6885,9 @@
       },
       "VN": {
         "currency": "VND",
-        "minAmount": 19000,
-        "maxAmount": 13799000,
-        "rawRange": "₫19,000 - ₫13,799,000"
+        "minAmount": 1300,
+        "maxAmount": 25430000,
+        "rawRange": "₫1,300 - ₫25,430,000"
       },
       "KZ": {
         "currency": "KZT",
@@ -6759,9 +6915,9 @@
       },
       "GH": {
         "currency": "GHS",
-        "minAmount": 5,
-        "maxAmount": 7250,
-        "rawRange": "GH₵5.00 - GH₵7,250.00"
+        "minAmount": 0.7,
+        "maxAmount": 13500,
+        "rawRange": "GH₵0.70 - GH₵13,500.00"
       },
       "UA": {
         "currency": "UAH",
@@ -7051,15 +7207,15 @@
     "perplexity": {
       "US": {
         "currency": "USD",
-        "minAmount": 5,
-        "maxAmount": 1999.99,
-        "rawRange": "$5.00 - $1,999.99"
+        "minAmount": 20,
+        "maxAmount": 700,
+        "rawRange": "$20.00 - $700.00"
       },
       "US-TX": {
         "currency": "USD",
-        "minAmount": 5,
-        "maxAmount": 1999.99,
-        "rawRange": "$5.00 - $1,999.99"
+        "minAmount": 20,
+        "maxAmount": 700,
+        "rawRange": "$20.00 - $700.00"
       },
       "CA": {
         "currency": "USD",
@@ -7281,9 +7437,9 @@
       },
       "PH": {
         "currency": "PHP",
-        "minAmount": 7,
-        "maxAmount": 3400,
-        "rawRange": "₱7.00 - ₱3,400.00"
+        "minAmount": 1300,
+        "maxAmount": 16250,
+        "rawRange": "₱1,300.00 - ₱16,250.00"
       },
       "NG": {
         "currency": "NGN",
@@ -7407,9 +7563,9 @@
       },
       "CH": {
         "currency": "CHF",
-        "minAmount": 20,
-        "maxAmount": 250,
-        "rawRange": "CHF 20.00 - CHF 250.00"
+        "minAmount": 4,
+        "maxAmount": 1550,
+        "rawRange": "CHF 4.00 - CHF 1'550.00"
       },
       "AU": {
         "currency": "USD",
